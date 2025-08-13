@@ -1,0 +1,19 @@
+{
+  "name": "google-login-e2e",
+  "private": true,
+  "version": "0.1.0",
+  "scripts": {
+    "cy:open": "cypress open --e2e",
+    "cy:open:chrome": "cypress open --e2e --browser chrome",
+    "cy:open:firefox": "cypress open --e2e --browser firefox",
+    "cy:run": "cypress run --e2e",
+    "cy:run:firefox": "cypress run --e2e --browser firefox",
+    "cy:open:chromium": "cypress open --e2e --browser chrome",
+    "cy:run:chromium": "cypress run --e2e --browser chrome --spec cypress/e2e/seed-login.cy.ts",
+    "cy:run:stealth": "cypress run --e2e --browser chrome --headed --spec cypress/e2e/seed-login.cy.ts"
+  },
+  "devDependencies": {
+    "cypress": "^13.17.0",
+    "dotenv": "^16.4.5"
+  }
+}
