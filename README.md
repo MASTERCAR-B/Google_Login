@@ -15,9 +15,7 @@ GOOGLE_PASSWORD=
 
 ```
 pnpm install
-pnpm cy:run:chromium # Step 1: seeds login headlessly into .chrome-profile
-
-pnpm cy:open:chromium # Step 2: open UI; run show-ui.cy.ts to see logged-in session
+pnpm cy:run:stealth
 ```
 
 Notes:
